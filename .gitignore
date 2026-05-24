@@ -1,0 +1,73 @@
+# Secrets — never commit
+.env
+*.key
+*.pem
+secrets/
+cookies/
+*.session
+*.cookies
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (if any tooling added later)
+node_modules/
+npm-debug.log*
+
+# Playwright artifacts
+playwright-report/
+test-results/
+
+# Resume / personal files and screenshots
+*.pdf
+*.png
+*.jpg
+*.jpeg
+"Ateeq Resume latest.pdf"
+
+# Word/Office docs (can embed author metadata)
+*.docx
+*.doc
+*.xlsx
+*.pptx
+
+# Claude Code workspace (session memory, plugin cache)
+.claude/
+
+# Misc
+*.zip
+*.log
+files.zip
